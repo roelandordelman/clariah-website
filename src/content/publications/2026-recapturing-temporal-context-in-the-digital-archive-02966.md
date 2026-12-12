@@ -11,6 +11,8 @@ status: unchecked
 category: enabled
 found_by:
 - grant-clariah-plus
+- grant-clariah-plus-text
+- clariah-fulltext
 first_found: '2026-12-06'
 harvest_status: unchecked
 ---
